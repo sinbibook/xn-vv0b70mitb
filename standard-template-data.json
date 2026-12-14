@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-14T05:19:15.399017811Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-14T05:22:36.921817567Z",
     "templateType": "trip_a",
     "propertyId": "b4e6757f-3f93-4bdd-8b92-6b47ace6cf6c",
     "homepageId": "01a27253-8fd2-7d4d-b77f-8e0f54590b6e"
@@ -1360,63 +1360,32 @@
                   "title": "한 폭의 그림 같은 전경이",
                   "images": [
                     {
-                      "id": "01a2726c-937f-7032-b0b5-b81d763dc678",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047611-cfea82aw5q.webp",
-                      "sortOrder": 3,
-                      "description": "about_greet",
+                      "id": "01a27300-b159-7f97-af19-1ffddafd9d9e",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797225754575-uzsahtbfrj.webp",
+                      "sortOrder": 6,
+                      "description": "",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     },
                     {
-                      "id": "01a2726c-9363-7e0e-aa87-91a8927e55ae",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047615-7ewczeu76j.webp",
-                      "sortOrder": 4,
-                      "description": "about_greet",
+                      "id": "01a27300-b106-764e-8846-690c7596ede5",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797225754574-9wt4ugqzqq.webp",
+                      "sortOrder": 7,
+                      "description": "",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     },
                     {
-                      "id": "01a2726c-9318-7880-9d0e-61dd5aea39c3",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047578-6uiv5bhs0q.webp",
-                      "sortOrder": 5,
-                      "description": "about_greet",
+                      "id": "01a27300-b0f8-7cc1-852c-ecd50c60179a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797225754574-2ed6bvvpue.webp",
+                      "sortOrder": 8,
+                      "description": "",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     }
                   ],
                   "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a",
-                  "description": ""
-                },
-                {
-                  "title": "",
-                  "images": [
-                    {
-                      "id": "01a2726c-9391-72f3-a8cd-66aa0569021c",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047571-enk7ifiqs3.webp",
-                      "sortOrder": 6,
-                      "description": "about_greet",
-                      "isSelected": true,
-                      "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
-                    },
-                    {
-                      "id": "01a2726c-93f8-779a-9ed6-f98e66064d1a",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047575-340alplm9c.webp",
-                      "sortOrder": 7,
-                      "description": "about_greet",
-                      "isSelected": true,
-                      "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
-                    },
-                    {
-                      "id": "01a2726c-93b9-711a-aad2-c555c5119f34",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047576-as6rychhdd.webp",
-                      "sortOrder": 8,
-                      "description": "about_greet",
-                      "isSelected": true,
-                      "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
-                    }
-                  ],
-                  "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296",
-                  "description": "제주 애월 라꾸르 풀빌라 펜션만의\n아름다운 풍경을 만나보세요."
+                  "description": "제주 애월 라꾸르 풀빌라 펜션에서\n아름다운 자연 풍경을 감상해 보세요."
                 }
               ]
             }
