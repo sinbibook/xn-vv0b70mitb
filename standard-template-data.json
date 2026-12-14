@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-14T04:03:59.786860312Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-14T05:19:15.399017811Z",
     "templateType": "trip_a",
     "propertyId": "b4e6757f-3f93-4bdd-8b92-6b47ace6cf6c",
     "homepageId": "01a27253-8fd2-7d4d-b77f-8e0f54590b6e"
@@ -1271,51 +1271,51 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "제주 애월 라꾸르 풀빌라 펜션에 오신 것을 환영합니다.",
                 "images": [
                   {
-                    "id": "01a27267-420c-703d-bfce-70f6b4ee43d1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699030-09vfb4toxo.webp",
+                    "id": "01a272fd-9bac-716c-b56b-af0d7365b49e",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552298-c35f697285.webp",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a27267-420f-76cc-b237-b91d486b48ef",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699033-02pi1h5s7e.webp",
+                    "id": "01a272fd-9b20-79a3-9ad1-f8ab341df8f0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552299-8x4xj54b2h.webp",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a27267-420f-74ba-806b-2045d4a6d14e",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699034-ekuc7fc68g.webp",
+                    "id": "01a272fd-9afb-7aca-990d-1431483a2448",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552299-8b908e0bdb.webp",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a27267-4307-7c99-9b3e-d6c9676cadf5",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699033-pm5k65h0wj.webp",
+                    "id": "01a272fd-9ac2-7dad-8c26-05e0ec366303",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552299-ye43jq30s5.webp",
                     "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a27267-4204-7273-923d-217f5d542aa8",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699057-ri6q9yd4rq.webp",
+                    "id": "01a272fd-9b56-73cc-a64d-88b99abc3d9c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552298-lmkdfbsrm1.webp",
                     "sortOrder": 4,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a27267-4309-7a02-acf0-7e7fcd84b766",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797215699053-e32x6ljvq8.webp",
+                    "id": "01a272fd-9aab-7446-9482-97f68c6427b4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_hero/1797225552297-k795rvssru.webp",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
@@ -1326,13 +1326,13 @@
               },
               "about": [
                 {
-                  "title": "제주 애월 라꾸르 풀빌라 펜션에 오신 것을 환영합니다.",
+                  "title": "",
                   "images": [
                     {
                       "id": "01a2726c-9317-73ad-95be-3a8556db3671",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047609-qdhd3sl468.webp",
                       "sortOrder": 0,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "21422047-3aed-4420-acd3-482526f7ae9e"
                     },
@@ -1340,7 +1340,7 @@
                       "id": "01a2726c-940c-7cd1-befe-3e0284919b8b",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047612-7wtg0zcbnt.webp",
                       "sortOrder": 1,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "21422047-3aed-4420-acd3-482526f7ae9e"
                     },
@@ -1348,7 +1348,7 @@
                       "id": "01a2726c-9306-77b6-9069-8456092b7cc6",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047577-now0s3pcdw.webp",
                       "sortOrder": 2,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "21422047-3aed-4420-acd3-482526f7ae9e"
                     }
@@ -1363,7 +1363,7 @@
                       "id": "01a2726c-937f-7032-b0b5-b81d763dc678",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047611-cfea82aw5q.webp",
                       "sortOrder": 3,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     },
@@ -1371,7 +1371,7 @@
                       "id": "01a2726c-9363-7e0e-aa87-91a8927e55ae",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047615-7ewczeu76j.webp",
                       "sortOrder": 4,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     },
@@ -1379,7 +1379,7 @@
                       "id": "01a2726c-9318-7880-9d0e-61dd5aea39c3",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047578-6uiv5bhs0q.webp",
                       "sortOrder": 5,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "909f5ca2-0a92-4ea6-9bd4-c91d6e668f2a"
                     }
@@ -1388,13 +1388,13 @@
                   "description": ""
                 },
                 {
-                  "title": "dkssudg",
+                  "title": "",
                   "images": [
                     {
                       "id": "01a2726c-9391-72f3-a8cd-66aa0569021c",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047571-enk7ifiqs3.webp",
                       "sortOrder": 6,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
                     },
@@ -1402,7 +1402,7 @@
                       "id": "01a2726c-93f8-779a-9ed6-f98e66064d1a",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047575-340alplm9c.webp",
                       "sortOrder": 7,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
                     },
@@ -1410,7 +1410,7 @@
                       "id": "01a2726c-93b9-711a-aad2-c555c5119f34",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a27253-8fd2-7d4d-b77f-8e0f54590b6e/main_about/1797216047576-as6rychhdd.webp",
                       "sortOrder": 8,
-                      "description": "",
+                      "description": "about_greet",
                       "isSelected": true,
                       "blockId": "56f51cb3-4f69-47f9-b1bd-e34762210296"
                     }
